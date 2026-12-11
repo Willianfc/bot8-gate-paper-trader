@@ -1,0 +1,1 @@
+module.exports={apps:[{name:'gate-paper-api',cwd:__dirname+'/backend',script:'./.venv/bin/uvicorn',args:'app:app --host 127.0.0.1 --port 8008',interpreter:'none',autorestart:true,max_restarts:20},{name:'gate-paper-ui',cwd:__dirname+'/frontend',script:'./node_modules/.bin/vite',args:'preview --host 127.0.0.1 --port 5173',interpreter:'none',autorestart:true}]};

@@ -1,0 +1,32 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# node
+node_modules/
+frontend/dist/
+dist/
+build/
+
+# env / secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets.*
+
+# data / logs
+*.db
+*.sqlite3
+data/
+logs/
+
+# ide / os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
